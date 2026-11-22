@@ -1,10 +1,9 @@
-<!--
+
 <div align="center">
   <img src="https://tenor.com/id/view/biboo-dance-gif-4949428245706424540.gif" alt="koseki" style="height:190px"  />
 </div>
 
----
-
+<!--
 - 👋 Hewwo, my name is Muhammad Zaenuril Hakim
 - 👀 I’m interested in web development
 - 🌱 I’m currently learning javascript
