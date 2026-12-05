@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   schedule:
     # runs every 2 hours
-    - cron: "* */2 * * *"
+    - cron: "*/1 * * * *"
 
 jobs:
   update-readme:
